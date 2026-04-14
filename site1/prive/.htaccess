@@ -1,0 +1,4 @@
+Authtype Basic
+Authname "Zone privée"
+AuthUserFile /etc/apache2/.htpasswd
+Require valid-user
